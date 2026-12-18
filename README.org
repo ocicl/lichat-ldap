@@ -4,7 +4,7 @@ LDAP authentication for the Lichat server
 
 |---------+----------------------------------------------------|
 | source  | git:https://codeberg.org/shirakumo/lichat-ldap.git |
-| commit  | 10da39d                                            |
+| commit  | 3c822ed                                            |
 | systems | lichat-ldap                                        |
 |---------+----------------------------------------------------|
    
